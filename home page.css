@@ -1,0 +1,44 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+body{background-size: cover;
+background-position: center;
+color: azure;
+background-image: url(images/Netflix.jpg);
+}
+header{display: flex;
+justify-content: space-between;
+padding: 20px;}
+
+.logo{color: red;
+border: none;
+font-size: 30px;}
+.signin{background-color: red;
+color: azure;
+padding: 8px 20px;
+border-radius: 10px;}
+.hero{text-align: center;
+margin-top: 300px;}
+.hero h1{font-weight: bold;
+font-size: 40px;}
+
+.hero h3{margin-top: 20px;}
+
+.emailbox{ margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.emailbox input{padding: 10px;
+width: 300px;
+border: none;}
+
+.emailbox button{padding: 15px 20px;
+background-color: red;
+color: white;
+border: none;
+font-size: 16px;
+
+
+}
